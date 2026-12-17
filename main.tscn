@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://x5dcu56w30fq"]
+
+[ext_resource type="PackedScene" uid="uid://cgvpmamxws315" path="res://cofre.glb" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://6fyx7ow6xxoy" path="res://tree.glb" id="2_h2yge"]
+
+[node name="Node3D" type="Node3D" unique_id=244001540]
+
+[node name="cofre" parent="." unique_id=1760235850 instance=ExtResource("1_0xm2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.87412894, 0, -0.66038823)
+
+[node name="Cofre_Tapa" parent="cofre" index="1" unique_id=1227129732]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.545, -0.373)
+
+[node name="Arbol" parent="." unique_id=1859962048 instance=ExtResource("2_h2yge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.173, 0, 1.6)
+
+[editable path="cofre"]
